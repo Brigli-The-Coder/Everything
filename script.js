@@ -1,44 +1,51 @@
 /* ============================================================
    NDRYSHO VETËM KËTË LISTË.
    - url   : linku i GitHub Pages ku do të dërgojë karta
-   - image : rruga e imazhit preview (vendose në folderin images/)
+   - image : imazhi preview (në të njëjtin folder me index.html)
    Nëse imazhi nuk ekziston, shfaqet automatikisht një ikonë QR placeholder.
    ============================================================ */
 const ITEMS = [
   {
     title: "SmileSync QR Code",
     desc: "QR code për klinikat dentare të SmileSync.",
-    url: "https://USERNAME.github.io/smilesync-qr/",
-    image: "images/smilesync-qr.jpg",
+    url: "https://brigli-the-coder.github.io/SmileSync-Qr-Code/",
+    image: "./smilesync-qr.jpg",
     accent: "#19c3c0"
   },
   {
     title: "StaffLinker NFC & QR Code",
     desc: "Kartë me NFC dhe QR për profilin e stafit.",
-    url: "https://USERNAME.github.io/stafflinker-nfc-qr/",
-    image: "images/stafflinker-nfc-qr.jpg",
+    url: "https://brigli-the-coder.github.io/Stafflinker-qr-and-nfc/",
+    image: "./stafflinker-nfc-qr.jpg",
     accent: "#ff9a3c"
   },
   {
     title: "StaffLinker QR Code pa tavolina",
     desc: "QR i përgjithshëm për lokalin, pa numra tavolinash.",
-    url: "https://USERNAME.github.io/stafflinker-qr-no-tables/",
-    image: "images/stafflinker-qr-no-tables.jpg",
+    url: "https://brigli-the-coder.github.io/Stafflinker-no-table/",
+    image: "./stafflinker-qr-no-tables.jpg",
     accent: "#ffb35c"
   },
   {
     title: "StaffLinker QR Code me tavolina",
     desc: "Një QR për çdo tavolinë të lokalit.",
-    url: "https://USERNAME.github.io/stafflinker-qr-with-tables/",
-    image: "images/stafflinker-qr-with-tables.jpg",
+    url: "https://brigli-the-coder.github.io/Stafflinker-qr-code-with-tables/",
+    image: "./stafflinker-qr-with-tables.jpg",
     accent: "#ff7a59"
   },
   {
     title: "QR Code me logo",
     desc: "QR code me logon tënde në qendër.",
-    url: "https://USERNAME.github.io/qr-with-logo/",
-    image: "images/qr-with-logo.jpg",
+    url: "https://brigli-the-coder.github.io/Qr-code-logo/",
+    image: "./qr-with-logo.jpg",
     accent: "#7d8bff"
+  },
+  {
+    title: "QR Code i thjeshtë",
+    desc: "QR code normal, pa logo dhe pa shtesa.",
+    url: "https://brigli-the-coder.github.io/Qr-code-thjesht/",
+    image: "./qr-normal.jpg",
+    accent: "#dfe5f2"
   }
 ];
 
