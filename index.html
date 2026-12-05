@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QR Hub</title>
+
+  <!-- Mos indekso, mos ndiq linqet, mos ruaj kopje në cache -->
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, notranslate">
+  <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="bingbot" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#060810">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="veil" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <header class="top">
+      <h1>QR Hub</h1>
+      <p>Gjeneratorët e QR dhe NFC për SmileSync dhe StaffLinker. Zgjidh një për ta hapur.</p>
+    </header>
+
+    <section id="grid" class="grid" aria-label="Lista e gjeneratorëve"></section>
+    <noscript><p class="nojs">Aktivizo JavaScript për të parë listën.</p></noscript>
+
+    <footer class="foot">Faqe private. Nuk indeksohet nga motorët e kërkimit.</footer>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="scene.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
